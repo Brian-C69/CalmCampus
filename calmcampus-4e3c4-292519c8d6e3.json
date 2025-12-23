@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "calmcampus-4e3c4",
+  "private_key_id": "292519c8d6e33474c8c926c20132f1e2e1c8045e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDf1fOgHuGeG2zH\nhP2zHUHZI1sAsnuz8KqZOVLDd5Y+QJ5oRXAXKxwNcrSNP+IlI5sZ5TPVjay5XPhO\nQ2SpyaORkuy/aWGaJeOBjwUgLONIgKuZrRl+ugpS7w7gwTCPcso7K5/RphegT/2U\nN7OvWkzmhxdCHAJFvBJ1iT6AuT5axPogYKkh9Pp7H57RdtJMJYj47CcjgDkTIe3q\nTDNkAatQFXgHc/bDfv0o844lGZcVPadh2PasQu4rh+BUOP/+4AI/c/bwCyPNbErw\nf30PuYhybJKu/us+F50Qng9NnjWFHDyFVAu6HFO0d9w/KRmzeJLXh7igwMzqe8Ld\nmx8IVwJfAgMBAAECggEARZUIIC2Za4IRBdEk4Mpmju67unLBm8Vj8y/rt5H0ZbPG\nyplTaBBhrxiKYiKK1YrFC37B51Accp8hHYs7vsBNFdL7v+EtkzLWD497Q25Q1VgS\ngDpcY5XH4dIo6NuFkgJYNZ6xFwYv8AkNxkaumANVRpCWPVnhpvX5MwqQIIn1hVeD\noVYFfQVPjRwRNLZYWWyJJ+Wa365U5rXcM+RIVv3yA2V57CY0phLyV5hQJZWNnmLl\nywPyoAZE5OggslHleTteyhj0ggdsX1kKuJD41TjNMyHtF5a92ZbJiZrry9jhUeYQ\nc9qc9RyBXJFn9jbDjViuCu+6t3CzeUAA1n7+YfJlwQKBgQD0beCzuyQZqCwZ4cbb\n/UNUsV9fhrD+NlDPf67ZsNiXif1lhLB2op8uaWXbW8iLNoUDNokHO8jGYkEP9pBA\niX5SIXLOBLj/5xcZyOoQJs09Yt3lbk3o+DKIrnzqfePSJ7MuB4jo5roA9VbQc5gg\n0xbzdJiATo9mW3e/MBfFqh1AoQKBgQDqboLwWYYkorQ1pljoEvwOmiwNX5mBJEfd\nhJtcsxgTauyQ5pvVUexOIcvNEzTVfJO4nVYSZbjox6SPBNM8JVch7lVq4GO9WrXr\n6QXu6WFGLG5+SdQpfHwN6DY2GsyhoWX2Bu8mzMgC1zhpWenW4pCZxkGXmrEH8J6i\nMyNpcLZi/wKBgE512tQ2tT7bIdTpCXliUbOlABVc2gGwE76XoNvWDaCPNdzZe/+I\n8gnm4UBJtRUi2g2O+utsgGVV8saaAfIFcJwSipShJXVXi63GNYQbwHP9AXd9Mdsf\nmLEROZ3X7UJvZe/XkVYZggl+t3BQOrwGpm5dtfoxvYxAvi6L1IWptpwhAoGAXJFi\nlrFi7JhqfDzBInJMoR9zgZxcKsg+sFOqXUJCoXg5DUZiBiuhGYDyznllBV95nQ5T\nbFRKXXBnpCmNl1RPQZCwndEY0S4+Y3bR5vK0fFcTEj7ozbDf80XcEiUm5DOs5Sb7\ny+BUofqFxePBGB7CZlYIlGp6uN3kZbu3oezlt9UCgYA+oM94uxQWXVItSMcPJBtr\nAEfvjxl12fXuP8EO94QkJzb+q7kEnxuucitcdVrqnZyM1YF6NA1EmN5mfBgF0vtI\n6Jub4NBx0nJx6aP1JKMKSTFx0ewqIo5bIY7ERZq2msY/t/ETp5LUSIn3+Z5ZkbWf\nBnKhgYOGP8E7fd8ELWccfg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@calmcampus-4e3c4.iam.gserviceaccount.com",
+  "client_id": "113146250783755379775",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40calmcampus-4e3c4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
